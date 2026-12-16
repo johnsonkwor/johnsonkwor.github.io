@@ -92,6 +92,14 @@
   .facts dt{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
   .facts dd{margin:6px 0 0;font-size:.98rem;line-height:1.45;color:var(--ink-2)}
 
+  .dailyquote{margin:clamp(30px,4.2vw,44px) 0 0;padding:clamp(20px,2.8vw,30px) 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+  .dailyquote .dq-label{font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);margin:0 0 12px}
+  .dailyquote blockquote{border:0;padding:0;margin:0;max-width:44em}
+  .dailyquote blockquote p{font-family:var(--display);font-weight:600;font-size:clamp(1.25rem,2.6vw,1.75rem);line-height:1.3;letter-spacing:-.015em;margin:0 0 12px;color:var(--ink)}
+  .dailyquote figcaption{font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);line-height:1.7}
+  .dailyquote figcaption b{color:var(--ink-2);font-weight:500}
+  @media print{.dailyquote{display:none}}
+
   section{padding-block:clamp(42px,6.4vw,76px);scroll-margin-top:var(--navh)}
   .sectitle{display:flex;align-items:baseline;gap:18px;margin-bottom:clamp(24px,3.2vw,36px);padding-bottom:12px;border-bottom:2px solid var(--ink)}
   .sectitle h2{font-family:var(--display);font-weight:800;font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:-.03em;margin:0;white-space:nowrap}
@@ -283,8 +291,8 @@
         two decades teaching other people to make it.
       </p>
       <div class="prose">
-        <p>I teach at <strong>Northern Illinois University</strong>, where I am Instructor of Record
-          in Art and Design Education and finish my PhD in December 2026. My dissertation asks what
+        <p>I teach at <strong>Northern Illinois University</strong>, where I teach in Art and Design Education,
+          as Instructor from spring 2027, and will complete my PhD in May 2027. My dissertation asks what
           happens when a design student's work is judged by cultural standards different from the
           ones that shaped it.</p>
         <p>Before that, fourteen years in Ghanaian classrooms. I was Senior Lecturer at
@@ -311,6 +319,12 @@
     <div><dt>Research</dt><dd>Cross-cultural assessment and critique in design education</dd></div>
     <div><dt>Based</dt><dd>DeKalb, Illinois</dd></div>
   </dl>
+
+  <figure class="dailyquote" aria-labelledby="dq-label">
+    <p class="dq-label" id="dq-label">Design quote of the day</p>
+    <blockquote><p id="dq-text">Design depends largely on constraints.</p></blockquote>
+    <figcaption><b id="dq-who">Charles and Ray Eames</b> <span class="dot">·</span> <span id="dq-src">Design Q&amp;A, 1972</span></figcaption>
+  </figure>
 </header>
 
 <main>
@@ -847,7 +861,7 @@
     </div>
 
     <div class="subhead"><h3>Education</h3><span class="line"></span></div>
-    <div class="entry"><div class="when">Expected Dec 2026</div><div class="what">
+    <div class="entry"><div class="when">Expected May 2027</div><div class="what">
       <strong>PhD, Art &amp; Design Education (ABD)</strong>
       <span>Northern Illinois University, DeKalb, Illinois</span>
       <em>Dissertation: “Cultural Differences in Assessment Practices in Undergraduate Graphic Design: A Ghana–US Comparison”</em>
@@ -1020,6 +1034,18 @@
       e.preventDefault(); openLb(t);
     }
   });
+})();
+</script>
+
+<script>
+(function(){
+  var Q=[["Design depends largely on constraints.", "Charles and Ray Eames", "Design Q&A, 1972"], ["One could describe Design as a plan for arranging elements to accomplish a particular purpose.", "Charles and Ray Eames", "Design Q&A, 1972"], ["Design addresses itself to the need.", "Charles and Ray Eames", "Design Q&A, 1972"], ["Good design is as little design as possible.", "Dieter Rams", "Ten principles for good design"], ["Good design is honest.", "Dieter Rams", "Ten principles for good design"], ["Good design is long-lasting.", "Dieter Rams", "Ten principles for good design"], ["Good design makes a product useful.", "Dieter Rams", "Ten principles for good design"], ["Less, but better.", "Dieter Rams", "Weniger, aber besser, 1995"], ["Less is not necessarily more.", "Milton Glaser", "Ten Things I Have Learned, AIGA talk, London"], ["Style is not to be trusted.", "Milton Glaser", "Ten Things I Have Learned, AIGA talk, London"], ["Doubt is better than certainty.", "Milton Glaser", "Ten Things I Have Learned, AIGA talk, London"], ["Tell the truth.", "Milton Glaser", "Ten Things I Have Learned, AIGA talk, London"], ["Professionalism is not enough.", "Milton Glaser", "Ten Things I Have Learned, AIGA talk, London"], ["Without play, there would be no Picasso. Without play, there is no experimentation.", "Paul Rand", "Graphic Wit, 1991"], ["Innovation leads one to see the new in the old and distinguishes the ingenious from the ingenuous.", "Paul Rand", "Design, Form, and Chaos, 1993"], ["I like things that are playful; I like things that are happy; I like things that will make the client smile.", "Paul Rand", "Lecture, Cooper Union, 1996"], ["Designing is not a profession but an attitude.", "László Moholy-Nagy", "Vision in Motion, 1947"], ["In visual perception a color is almost never seen as it really is.", "Josef Albers", "Interaction of Color, 1963"], ["The grid system is an aid, not a guarantee.", "Josef Müller-Brockmann", "Grid Systems in Graphic Design, 1981"], ["Typography exists to honor content.", "Robert Bringhurst", "The Elements of Typographic Style, 1992"], ["Typography is what language looks like.", "Ellen Lupton", "Thinking with Type, 2004"], ["The essence of the new typography is clarity.", "Jan Tschichold", "The New Typography, 1928"], ["Printing should be invisible.", "Beatrice Warde", "Lecture title, 1930, later published as The Crystal Goblet"], ["Process is more important than outcome.", "Bruce Mau", "An Incomplete Manifesto for Growth, 1998"], ["Love your experiments (as you would an ugly child).", "Bruce Mau", "An Incomplete Manifesto for Growth, 1998"], ["Allow events to change you.", "Bruce Mau", "An Incomplete Manifesto for Growth, 1998"], ["Forget about good.", "Bruce Mau", "An Incomplete Manifesto for Growth, 1998"], ["Capture accidents.", "Bruce Mau", "An Incomplete Manifesto for Growth, 1998"], ["Begin anywhere.", "Bruce Mau", "An Incomplete Manifesto for Growth, 1998"], ["Collaborate.", "Bruce Mau", "An Incomplete Manifesto for Growth, 1998"], ["Having guts always works out for me.", "Stefan Sagmeister", "Things I Have Learned in My Life So Far, 2008"], ["Trying to look good limits my life.", "Stefan Sagmeister", "Things I Have Learned in My Life So Far, 2008"], ["Design is not just what it looks like and feels like. Design is how it works.", "Steve Jobs", "The New York Times Magazine, 2003"], ["Everyone designs who devises courses of action aimed at changing existing situations into preferred ones.", "Herbert A. Simon", "The Sciences of the Artificial, 1969"], ["All men are designers. All that we do, almost all the time, is design, for design is basic to all human activity.", "Victor Papanek", "Design for the Real World, 1971"], ["Form ever follows function.", "Louis Sullivan", "The Tall Office Building Artistically Considered, 1896"], ["Have nothing in your houses that you do not know to be useful, or believe to be beautiful.", "William Morris", "The Beauty of Life, 1880"], ["A house is a machine for living in.", "Le Corbusier", "Toward an Architecture, 1923"], ["Architects, sculptors, painters, we must all return to the crafts!", "Walter Gropius", "Bauhaus Manifesto, 1919"], ["Perfection is finally attained not when there is no longer anything to add, but when there is no longer anything to take away.", "Antoine de Saint-Exupéry", "Wind, Sand and Stars, 1939"], ["Design is one.", "Massimo and Lella Vignelli", "Their working motto"]];
+  var d=new Date();
+  var day=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);
+  var q=Q[day%Q.length];
+  document.getElementById('dq-text').textContent=q[0];
+  document.getElementById('dq-who').textContent=q[1];
+  document.getElementById('dq-src').textContent=q[2];
 })();
 </script>
 </body>
